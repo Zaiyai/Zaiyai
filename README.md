@@ -15,6 +15,7 @@ I am a 2nd-year Computer Science Major in Application Development in the Univers
 
 - UMak InfoTechnolympics 2026 (🏆 Champion Python)
 - UMak InfoTechnolympics 2025 (🏆 3rd Place Java)
+- IT Skills Olympics 2026
 
 ### Game Jams
 
