@@ -77,13 +77,18 @@ I am a 2nd-year Computer Science Major in Application Development in the Univers
 
 ### Applications
 
+`0% AI Usage`
 - FretNote - A songwriting collaboration app.  
   <img src="https://img.shields.io/badge/Expo-000000?style=flat-square&logo=Expo&logoColor=white"/> <img src="https://img.shields.io/badge/-React%20native-000?&logo=React&style=flat-square"/> <img src="https://shields.io/badge/TypeScript-3178C6?style=flat-square&logo=TypeScript&logoColor=FFF"/> <img src="https://shields.io/badge/JavaScript-F7DF1E?logo=JavaScript&logoColor=000&style=flat-square"/> <img src="https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=white&style=flat-square"/>
-- Swipeflix - A matchmaking movie app.  
-  <img src="https://img.shields.io/badge/Next.js-black?logo=next.js&logoColor=white"/> <img src="https://shields.io/badge/TypeScript-3178C6?style=flat-square&logo=TypeScript&logoColor=FFF"/> <img src="https://shields.io/badge/JavaScript-F7DF1E?logo=JavaScript&logoColor=000&style=flat-square"/> <img src="https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=white&style=flat-square"/>
+
 - WhatDoYouWant - A goal note-taking app. <br>
   <img src="https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=fff"/> <img src="https://img.shields.io/badge/Dart-%230175C2.svg?logo=dart&logoColor=white"/> <img src="https://img.shields.io/badge/SQLite-%2307405e.svg?logo=sqlite&logoColor=white"> <img src="https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=white&style=flat-square"/>
-  
+
+`Making with Agentic Development`
+- Swipeflix - A matchmaking movie app.  
+  <img src="https://img.shields.io/badge/Next.js-black?logo=next.js&logoColor=white"/> <img src="https://shields.io/badge/TypeScript-3178C6?style=flat-square&logo=TypeScript&logoColor=FFF"/> <img src="https://shields.io/badge/JavaScript-F7DF1E?logo=JavaScript&logoColor=000&style=flat-square"/> <img src="https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=white&style=flat-square"/>
+- PARA PO! - A Taguig city TODAs blotter website. <br>
+    <img src="https://img.shields.io/badge/Next.js-black?logo=next.js&logoColor=white"/> <img src="https://shields.io/badge/TypeScript-3178C6?style=flat-square&logo=TypeScript&logoColor=FFF"/> <img src="https://shields.io/badge/JavaScript-F7DF1E?logo=JavaScript&logoColor=000&style=flat-square"/> <img src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=fff"/>
 <hr>
 
 ## Contact 📞
