@@ -87,9 +87,9 @@ I am a 2nd-year Computer Science Major in Application Development in the Univers
 
 `Making with Agentic Development`
 - Swipeflix - A matchmaking movie app.  
-  <img src="https://img.shields.io/badge/Next.js-black?logo=next.js&logoColor=white"/> <img src="https://shields.io/badge/TypeScript-3178C6?style=flat-square&logo=TypeScript&logoColor=FFF"/> <img src="https://shields.io/badge/JavaScript-F7DF1E?logo=JavaScript&logoColor=000&style=flat-square"/> <img src="https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=white&style=flat-square"/>
+  <img src="https://img.shields.io/badge/Next.js-black?logo=next.js&logoColor=white"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff"/> <img src="https://shields.io/badge/JavaScript-F7DF1E?logo=JavaScript&logoColor=000&style=flat-square"/> <img src="https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=white&style=flat-square"/>
 - PARA PO! - A Taguig city TODAs blotter website. <br>
-    <img src="https://img.shields.io/badge/Next.js-black?logo=next.js&logoColor=white"/> <img src="https://shields.io/badge/TypeScript-3178C6?style=flat-square&logo=TypeScript&logoColor=FFF"/> <img src="https://shields.io/badge/JavaScript-F7DF1E?logo=JavaScript&logoColor=000&style=flat-square"/> <img src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=fff"/>
+    <img src="https://img.shields.io/badge/Next.js-black?logo=next.js&logoColor=white"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff"/> <img src="https://shields.io/badge/JavaScript-F7DF1E?logo=JavaScript&logoColor=000&style=flat-square"/> <img src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=fff"/>
 <hr>
 
 ## Contact 📞
