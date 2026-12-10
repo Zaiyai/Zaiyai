@@ -50,8 +50,11 @@ I am a 2nd-year Computer Science Major in Application Development in the Univers
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=fff"/>
   <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=fff"/>
 </p>
+
+### APIs and Database
 <p>
   <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white"/>
   <img src="https://img.shields.io/badge/SQLite-%2307405e.svg?logo=sqlite&logoColor=white&style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
   <img src="https://img.shields.io/badge/REST%20APIs-000000?style=for-the-badge&logo=fastapi&logoColor=white"/>
@@ -66,11 +69,7 @@ I am a 2nd-year Computer Science Major in Application Development in the Univers
   <img src="https://img.shields.io/badge/Android%20Studio-1976D2?logo=androidstudio&logoColor=fff&style=for-the-badge"/>
 </p>
 
-### Game Engines
-
-<p>
-  <img src="https://img.shields.io/badge/Godot-%23FFFFFF.svg?style=for-the-badge&logo=godot-engine"/>
-</p>
+ Game Engine I'm used to is   <img src="https://img.shields.io/badge/Godot-%23FFFFFF.svg?&logo=godot-engine"/>
 
 <hr>
 
@@ -89,7 +88,7 @@ I am a 2nd-year Computer Science Major in Application Development in the Univers
 - Swipeflix - A matchmaking movie app.  
   <img src="https://img.shields.io/badge/Next.js-black?logo=next.js&logoColor=white"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff"/> <img src="https://shields.io/badge/JavaScript-F7DF1E?logo=JavaScript&logoColor=000&style=flat-square"/> <img src="https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=white&style=flat-square"/>
 - PARA PO! - A Taguig city TODAs blotter website. <br>
-    <img src="https://img.shields.io/badge/Next.js-black?logo=next.js&logoColor=white"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff"/> <img src="https://shields.io/badge/JavaScript-F7DF1E?logo=JavaScript&logoColor=000&style=flat-square"/> <img src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=fff"/>
+    <img src="https://img.shields.io/badge/Next.js-black?logo=next.js&logoColor=white"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff"/> <img src="https://shields.io/badge/JavaScript-F7DF1E?logo=JavaScript&logoColor=000&style=flat-square"/> <img src="https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=white&style=flat-square"/>
 <hr>
 
 ## Contact 📞
