@@ -22,6 +22,7 @@ I am a 2nd-year Computer Science Major in Application Development in the Univers
 - [Pizza Jam 12 (5th place)](https://itch.io/jam/pizza-jam-pizza-prize-12/rate/2829443) 
 - [2D Game Jam 2024 (9th place)](https://itch.io/jam/2d-game-jam-official/rate/2802374)
 - [Chill Jam 9](https://itch.io/jam/chill-jam-9/rate/2774490)
+- The MFG Gambler's Jam
 
 <hr>
 
