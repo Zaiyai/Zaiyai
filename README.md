@@ -69,7 +69,7 @@ I am a 2nd-year Computer Science Major in Application Development in the Univers
   <img src="https://img.shields.io/badge/Android%20Studio-1976D2?logo=androidstudio&logoColor=fff&style=for-the-badge"/>
 </p>
 
- Game Engine I'm used to is   <img src="https://img.shields.io/badge/Godot-%23FFFFFF.svg?&logo=godot-engine"/>
+<img src="https://img.shields.io/badge/Godot-%23FFFFFF.svg?&logo=godot-engine"/> is the Game Engine I'm used to   
 
 <hr>
 
