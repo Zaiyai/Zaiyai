@@ -1,6 +1,6 @@
 ## 👋 Hi, I'm Edrian
 
-I am a 2nd-year Computer Science Major in Application Development in the University of Makati. I build a lot of things from simple android apps, to multi-platform games, to full-stack applications. I take pride in my self-study journey and I join hackathons and competitions every chance I get. 
+&emsp;&emsp;&emsp;I am a 2nd-year Computer Science Major in Application Development in the University of Makati. I build a lot of things from simple android apps, to multi-platform games, to full-stack applications. I take pride in my self-study journey and I join hackathons and competitions every chance I get.
 
 <hr>
 
@@ -12,9 +12,9 @@ I am a 2nd-year Computer Science Major in Application Development in the Univers
 
 ### Competitions
 
-- UMak InfoTechnolympics 2026 (🏆 Champion Python)
-- UMak InfoTechnolympics 2025 (🏆 3rd Place Java)
-- IT Skills Olympics 2026
+| UMak InfoTechnolympics 2026 | UMak InfoTechnolympics 2025 | IT Skills Olympics 2026 |
+| :---: | :---: | :---: |
+|  **🏆 Champion - Python** | **3rd Place - Java** | **Top 20 - Python** |
 
 ### Game Jams
 
