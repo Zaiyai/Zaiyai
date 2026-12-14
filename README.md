@@ -1,4 +1,4 @@
-## Hello, I'm Edrian! 👋
+## 👋 Hi, I'm Edrian
 
 I am a 2nd-year Computer Science Major in Application Development in the University of Makati. I build a lot of things from simple android apps, to multi-platform games, to full-stack applications. I take pride in my self-study journey and I join hackathons and competitions every chance I get. 
 
@@ -76,21 +76,21 @@ I am a 2nd-year Computer Science Major in Application Development in the Univers
 
 ## Currently Working On 🔭
 
-### Applications
+<a href="https://github.com/Zaiyai/songwriter">
+  <img width="479" height="194" alt="FretNote" src="https://github.com/user-attachments/assets/fcd7f56c-65a2-487d-b7b0-0fbddd689427" />
+</a>
 
-`0% AI Usage`
-- FretNote - A songwriting collaboration app.  
-  <img src="https://img.shields.io/badge/Expo-000000?style=flat-square&logo=Expo&logoColor=white"/> <img src="https://img.shields.io/badge/-React%20native-000?&logo=React&style=flat-square"/> <img src="https://shields.io/badge/TypeScript-3178C6?style=flat-square&logo=TypeScript&logoColor=FFF"/> <img src="https://shields.io/badge/JavaScript-F7DF1E?logo=JavaScript&logoColor=000&style=flat-square"/> <img src="https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=white&style=flat-square"/>
+<a href="https://github.com/Zaiyai/swipeflix">
+  <img width="297" height="194" alt="SWIPEFLIX" src="https://github.com/user-attachments/assets/49725f5f-2ee7-4b53-9a6e-87a78ffb9439" />
+</a>
 
-- WhatDoYouWant - A goal note-taking app. <br>
-  <img src="https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=fff"/> <img src="https://img.shields.io/badge/Dart-%230175C2.svg?logo=dart&logoColor=white"/> <img src="https://img.shields.io/badge/SQLite-%2307405e.svg?logo=sqlite&logoColor=white"> <img src="https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=white&style=flat-square"/>
+<a href="https://github.com/Zaiyai/what-do-you-want">
+  <img width="297" height="194" alt="WDYW" src="https://github.com/user-attachments/assets/7e264818-d750-46a4-b959-47fd6ee74953" />
+</a>
 
-`Making with Agentic Development`
-- Swipeflix - A matchmaking movie app.  
-  <img src="https://img.shields.io/badge/Next.js-black?logo=next.js&logoColor=white"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff"/> <img src="https://shields.io/badge/JavaScript-F7DF1E?logo=JavaScript&logoColor=000&style=flat-square"/> <img src="https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=white&style=flat-square"/>
-- PARA PO! - A Taguig city TODAs blotter website. <br>
-    <img src="https://img.shields.io/badge/Next.js-black?logo=next.js&logoColor=white"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff"/> <img src="https://shields.io/badge/JavaScript-F7DF1E?logo=JavaScript&logoColor=000&style=flat-square"/> <img src="https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=white&style=flat-square"/>
-<hr>
+<a href="https://github.com/Zaiyai/para-po-">
+  <img width="479" height="194" alt="Para Po!" src="https://github.com/user-attachments/assets/11ccd4ee-2692-4451-b7ff-ee3951057da3" />
+</a>
 
 ## Contact 📞
 
