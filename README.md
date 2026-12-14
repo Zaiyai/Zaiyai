@@ -8,7 +8,8 @@
 
 ### Hackathons
 
-- Blue Hacks 2026 • InterCICSkwela-Hackathon (BatStateU-Alangilan) 2026
+| Blue Hacks 2026 | InterCICSkwela-Hackathon (BatStateU-Alangilan) 2026 | 
+| :---: | :---: | 
 
 ### Competitions
 
@@ -18,7 +19,9 @@
 
 ### Game Jams
 
-- [Pizza Jam 12 (5th place)](https://itch.io/jam/pizza-jam-pizza-prize-12/rate/2829443) • [2D Game Jam 2024 (9th place)](https://itch.io/jam/2d-game-jam-official/rate/2802374) • [Chill Jam 9](https://itch.io/jam/chill-jam-9/rate/2774490) • [The MFG Gambler's Jam](https://itch.io/jam/the-mfg-gamblers-jam/rate/5566317)
+| [Pizza Jam 12](https://itch.io/jam/pizza-jam-pizza-prize-12/rate/2829443) | [2D Game Jam 2024](https://itch.io/jam/2d-game-jam-official/rate/2802374) | [Chill Jam 9](https://itch.io/jam/chill-jam-9/rate/2774490) | [The MFG Gambler's Jam](https://itch.io/jam/the-mfg-gamblers-jam/rate/5566317) |
+| :---: | :---: | :---: |  :---: |  
+| **5th Place** | **9th Place** |  **25th Place** | Ongoing |
 
 <hr>
 
