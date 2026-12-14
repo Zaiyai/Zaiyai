@@ -8,8 +8,7 @@ I am a 2nd-year Computer Science Major in Application Development in the Univers
 
 ### Hackathons
 
-- Blue Hacks 2026
-- InterCICSkwela-Hackathon (Batangas State University - Alangilan) 2026
+- Blue Hacks 2026 • InterCICSkwela-Hackathon (BatStateU-Alangilan) 2026
 
 ### Competitions
 
@@ -19,18 +18,13 @@ I am a 2nd-year Computer Science Major in Application Development in the Univers
 
 ### Game Jams
 
-- [Pizza Jam 12 (5th place)](https://itch.io/jam/pizza-jam-pizza-prize-12/rate/2829443) 
-- [2D Game Jam 2024 (9th place)](https://itch.io/jam/2d-game-jam-official/rate/2802374)
-- [Chill Jam 9](https://itch.io/jam/chill-jam-9/rate/2774490)
-- [The MFG Gambler's Jam](https://itch.io/jam/the-mfg-gamblers-jam/rate/5566317)
+- [Pizza Jam 12 (5th place)](https://itch.io/jam/pizza-jam-pizza-prize-12/rate/2829443) • [2D Game Jam 2024 (9th place)](https://itch.io/jam/2d-game-jam-official/rate/2802374) • [Chill Jam 9](https://itch.io/jam/chill-jam-9/rate/2774490) • [The MFG Gambler's Jam](https://itch.io/jam/the-mfg-gamblers-jam/rate/5566317)
 
 <hr>
 
 ## Tech Stack & Tools 🛠️
 
-### Programming Languages
-
-<p>
+**Programming Languages:** &nbsp;
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
@@ -38,11 +32,8 @@ I am a 2nd-year Computer Science Major in Application Development in the Univers
   <img src="https://custom-icon-badges.demolab.com/badge/C%23-%23239120.svg?style=for-the-badge&logo=cshrp&logoColor=white"/>
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
   <img src="https://img.shields.io/badge/Dart-%230175C2.svg?logo=dart&logoColor=white&style=for-the-badge"/>
-</p>
 
-### Libraries / Frameworks
-
-<p>
+**Libraries / Frameworks:** &nbsp;
   <img src="https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=fff"/>
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
   <img src="https://img.shields.io/badge/-React%20native-000?style=for-the-badge&logo=React"/>
@@ -50,27 +41,16 @@ I am a 2nd-year Computer Science Major in Application Development in the Univers
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=fff"/>
   <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=fff"/>
-</p>
 
-### APIs and Database
-<p>
+**APIs and Database:** &nbsp;
   <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white"/>
   <img src="https://img.shields.io/badge/Postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white"/>
   <img src="https://img.shields.io/badge/SQLite-%2307405e.svg?logo=sqlite&logoColor=white&style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
   <img src="https://img.shields.io/badge/REST%20APIs-000000?style=for-the-badge&logo=fastapi&logoColor=white"/>
-</p>
 
-### Code Editors
-
-<p>
-  <img src="https://custom-icon-badges.demolab.com/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-  <img src="https://custom-icon-badges.demolab.com/badge/Visual%20Studio-5C2D91.svg?style=for-the-badge&logo=visualstudio&logoColor=white"/>
-  <img src="https://img.shields.io/badge/IntelliJIDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Android%20Studio-1976D2?logo=androidstudio&logoColor=fff&style=for-the-badge"/>
-</p>
-
-<img src="https://img.shields.io/badge/Godot-%23FFFFFF.svg?&logo=godot-engine"/> is the Game Engine I'm used to   
+**Game Engine:** &nbsp;
+  <img src="https://img.shields.io/badge/Godot-%23FFFFFF.svg?&style=for-the-badge&logo=godot-engine"/>   
 
 <hr>
 
