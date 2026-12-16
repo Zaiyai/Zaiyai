@@ -64,7 +64,7 @@
 </a>
 
 <a href="https://github.com/Zaiyai/swipeflix">
-  <img width="297" height="194" alt="SWIPEFLIX" src="https://github.com/user-attachments/assets/5202c33e-3b11-4389-983a-f537b4f929c6" />
+  <img width="297" height="194" alt="SWIPEFLIX" src="https://github.com/user-attachments/assets/3ed91b5d-71fa-4af2-ab50-f0548ce1068e" />
 </a>
 
 <a href="https://github.com/Zaiyai/what-do-you-want">
