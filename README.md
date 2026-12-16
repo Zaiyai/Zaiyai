@@ -60,19 +60,19 @@
 ## Currently Working On 🔭
 
 <a href="https://github.com/Zaiyai/songwriter">
-  <img width="479" height="194" alt="FretNote" src="https://github.com/user-attachments/assets/fcd7f56c-65a2-487d-b7b0-0fbddd689427" />
+  <img width="479" height="194" alt="Songwriter" src="https://github.com/user-attachments/assets/2d324245-096c-429a-8196-7766829ec185" />
 </a>
 
 <a href="https://github.com/Zaiyai/swipeflix">
-  <img width="297" height="194" alt="SWIPEFLIX" src="https://github.com/user-attachments/assets/49725f5f-2ee7-4b53-9a6e-87a78ffb9439" />
+  <img width="297" height="194" alt="SWIPEFLIX" src="https://github.com/user-attachments/assets/5202c33e-3b11-4389-983a-f537b4f929c6" />
 </a>
 
 <a href="https://github.com/Zaiyai/what-do-you-want">
-  <img width="297" height="194" alt="WDYW" src="https://github.com/user-attachments/assets/7e264818-d750-46a4-b959-47fd6ee74953" />
+  <img width="297" height="194" alt="WDYW" src="https://github.com/user-attachments/assets/ae45f863-1830-4729-8ae8-d9a8fa5ebca5" />
 </a>
 
 <a href="https://github.com/Zaiyai/para-po-">
-  <img width="479" height="194" alt="Para Po!" src="https://github.com/user-attachments/assets/11ccd4ee-2692-4451-b7ff-ee3951057da3" />
+  <img width="479" height="194" alt="Para Po!" src="https://github.com/user-attachments/assets/6ad71ef3-5263-45ff-9101-ac5176bcd69c" />
 </a>
 
 ## Contact 📞
