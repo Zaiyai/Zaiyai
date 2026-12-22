@@ -60,7 +60,7 @@
 ## Currently Working On 🔭
 
 <a href="https://github.com/Zaiyai/songwriter">
-  <img width="479" height="194" alt="Songwriter" src="https://github.com/user-attachments/assets/5e9362db-976c-4f25-8396-83a563be407c" />
+  <img width="479" height="194" alt="Songwriter" src="https://github.com/user-attachments/assets/b81a88df-92a0-4542-afcf-c2f64222803b" />
 </a>
 
 <a href="https://github.com/Zaiyai/swipeflix">
