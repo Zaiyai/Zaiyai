@@ -68,11 +68,11 @@
 </a>
 
 <a href="https://github.com/Zaiyai/what-do-you-want">
-  <img width="297" height="194" alt="WDYW" src="https://github.com/user-attachments/assets/b93a8340-c2de-4abd-8e24-7ed461b3b1a4" />
+  <img width="297" height="194" alt="WDYW" src="https://github.com/user-attachments/assets/2bccc849-fd09-410e-9ebf-430e6a408801" />
 </a>
 
 <a href="https://github.com/Zaiyai/para-po-">
-  <img width="479" height="194" alt="Para Po!" src="https://github.com/user-attachments/assets/92b76b4c-e6ff-4909-8a16-aa84c03f4361" />
+  <img width="479" height="194" alt="Para Po!" src="https://github.com/user-attachments/assets/38d92a15-425b-4e91-9605-51d89154354a" />
 </a>
 
 ## Contact 📞
