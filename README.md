@@ -59,8 +59,8 @@
 
 ## Currently Working On 🔭
 
-<a href="https://github.com/Zaiyai/songwriter">
-  <img width="479" height="194" alt="Songwriter" src="https://github.com/user-attachments/assets/b81a88df-92a0-4542-afcf-c2f64222803b" />
+<a href="https://github.com/Zaiyai/fretnote">
+  <img width="479" height="194" alt="FretNote" src="https://github.com/user-attachments/assets/e89ff455-7715-423a-bbda-31fbab46042c" />
 </a>
 
 <a href="https://github.com/Zaiyai/swipeflix">
