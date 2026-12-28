@@ -60,11 +60,11 @@
 ## Currently Working On 🔭
 
 <a href="https://github.com/Zaiyai/fretnote">
-  <img width="479" height="194" alt="FretNote" src="https://github.com/user-attachments/assets/e89ff455-7715-423a-bbda-31fbab46042c" />
+  <img width="479" height="194" alt="FretNote" src="https://github.com/user-attachments/assets/e3957414-5668-42b8-b650-3665487953ee" />
 </a>
 
 <a href="https://github.com/Zaiyai/swipeflix">
-  <img width="297" height="194" alt="SWIPEFLIX" src="https://github.com/user-attachments/assets/09473815-e942-41bd-a01b-97f6c3db0ab0" />
+  <img width="297" height="194" alt="SWIPEFLIX" src="https://github.com/user-attachments/assets/51a51f4e-615e-4899-b210-ee1be7984464" />
 </a>
 
 <a href="https://github.com/Zaiyai/what-do-you-want">
